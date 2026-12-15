@@ -26,7 +26,7 @@
 - `@Alibaba` Java / Backend engineer
 - Focus on distributed systems and AI application engineering
 - Recent direction: agent tooling, MCP/Spring AI demos, LLM training practice
-- Public repos: `38` (data synced on `2026-12-14`)
+- Public repos: `38` (data synced on `2026-12-15`)
 
 ## Active Projects (2026)
 
@@ -72,7 +72,7 @@
 | Metric | Value |
 | --- | --- |
 | Public repos | `38` |
-| Followers / Following | `19` / `12` |
+| Followers / Following | `20` / `12` |
 | Total stars (owned repos) | `39` |
 | Total forks (owned repos) | `6` |
 | Top languages | `Java, TypeScript, Python, JavaScript, HTML` |
