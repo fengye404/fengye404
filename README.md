@@ -26,18 +26,18 @@
 - `@Alibaba` Java / Backend engineer
 - Focus on distributed systems and AI application engineering
 - Recent direction: agent tooling, MCP/Spring AI demos, LLM training practice
-- Public repos: `38` (data synced on `2026-12-24`)
+- Public repos: `39` (data synced on `2026-12-25`)
 
 ## Active Projects (2026)
 
 | Project | What it is | Stack | Last push |
 | --- | --- | --- | --- |
+| [blog](https://github.com/fengye404/blog) | Personal technical blog and writing archive | JavaScript, Hexo | 2026-12 |
+| [flashcua-mlx](https://github.com/fengye404/flashcua-mlx) | Low-latency local Computer-Use Agent on Apple Silicon (MLX + Qwen4-35B-A3B), inspired by FlashCUA | Python | 2026-12 |
 | [fengye-skills](https://github.com/fengye404/fengye-skills) | Personal Copilot Agent Skills collection | Python | 2026-12 |
 | [chrome-agent](https://github.com/fengye404/chrome-agent) | Local Chrome extension and CLI for assisting with video submission forms. | JavaScript | 2026-11 |
 | [cs336-assignment](https://github.com/fengye404/cs336-assignment) | No description yet | Python | 2026-10 |
-| [blog](https://github.com/fengye404/blog) | Personal technical blog and writing archive | JavaScript, Hexo | 2026-10 |
 | [cs336-study](https://github.com/fengye404/cs336-study) | No description yet | Jupyter Notebook | 2026-07 |
-| [claude-code-java](https://github.com/fengye404/claude-code-java) | Java implementation of Claude Code-style agent workflows | Java, Spring Boot, Spring AI | 2026-04 |
 
 ## Open Source Contributions
 
@@ -71,9 +71,9 @@
 
 | Metric | Value |
 | --- | --- |
-| Public repos | `38` |
+| Public repos | `39` |
 | Followers / Following | `20` / `12` |
-| Total stars (owned repos) | `39` |
+| Total stars (owned repos) | `40` |
 | Total forks (owned repos) | `6` |
 | Top languages | `Java, TypeScript, Python, JavaScript, HTML` |
 
